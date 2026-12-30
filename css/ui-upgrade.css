@@ -120,6 +120,11 @@ input,select,textarea{max-width:100%}
 .lang-opt.active .lang-opt-code{background:rgba(0,255,156,.18);color:#00ff9c}
 .lang-opt.active .lang-opt-tick{display:flex}
 @media (max-width:340px){.lang-opt-name{font-size:11.5px}}
+/* 2026-12-30b: language picker rows (opened from Settings > Language row) */
+#profLangPicker{animation:fadeIn .18s ease}
+#profLangPicker .lang-row-opt{-webkit-tap-highlight-color:transparent;transition:transform .12s ease,background .15s}
+#profLangPicker .lang-row-opt:active{transform:scale(.985)}
+#profLangRow:active{background:rgba(255,255,255,.09) !important}
 
 /* ---------- Match Details (showDet) ---------- */
 .md-wrap{display:flex;flex-direction:column;gap:12px;padding-bottom:6px}
